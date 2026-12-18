@@ -1,6 +1,6 @@
 # RETAIL BUSINESS INTELLIGENCE DASHBOARD
 
-## 📊 Project Overview
+## 📊 Project Overview 
 
 The Retail Business Intelligence Dashboard is a Power BI project designed to analyze retail business performance and turn raw sales data into meaningful business insights.
 
